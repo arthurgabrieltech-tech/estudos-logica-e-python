@@ -4,37 +4,87 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Painel de Controle</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
     <header>
         <h1>Sistema de Roteirização</h1>
-        <img src="" alt="">
+        <p>Usuário: Administrador</p>
     </header>
 
     <nav>
-        <main>
-            <section>
-                <h2>Indicadores</h2>
-                <p>Total de pedidos:</p>
-                <p>Pedidos pendentes:</p>
-                <p>Entregas concluídas:</p>
-            </section>
-            <section>
-                <h2>Pedidos recentes</h2>
-                <table>
-                    <thead>
-
-                    </thead>
-
-                    <tbody>
-                        
-                    </tbody>
-                </table>
-            </section>
-        </main>
+        <ul>
+            <li><a href="principal.html">Dashboard</a></li>
+            <li><a href="entregas.html">Cadastro de Entregas</a></li>
+            <li><a href="dashboard.html">Gerenciamento de Pedidos</a></li>
+        </ul>
     </nav>
+
+    <main>
+
+        <section>
+            <h2>Indicadores</h2>
+
+            <article>
+                <h3>Total de Pedidos</h3>
+                <p>150</p>
+            </article>
+
+            <article>
+                <h3>Pedidos Pendentes</h3>
+                <p>52</p>
+            </article>
+
+            <article>
+                <h3>Pedidos em Andamento</h3>
+                <p>60</p>
+            </article>
+
+            <article>
+                <h3>Pedidos Concluídos</h3>
+                <p>38</p>
+            </article>
+
+        </section>
+
+        <section>
+            <h2>Pedidos Recentes</h2>
+            <table>
+        
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Destinatário</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>001</td>
+                        <td>João da Silva</td>
+                        <td>Pendente</td>
+                    </tr>
+                    <tr>
+                        <td>002</td>
+                        <td>Maria Oliveira</td>
+                        <td>Em Andamento</td>
+                    </tr>
+                    <tr>
+                        <td>003</td>
+                        <td>Carlos Santos</td>
+                        <td>Concluído</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+    </main>
+
     <footer>
-        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Distinctio eius quae, cumque laboriosam neque exercitationem veniam quis esse ea vitae ad blanditiis doloremque doloribus voluptas, ipsa aspernatur accusamus qui voluptate?
+        <p>&copy; 2026 Sistema de Roteirização. Todos os direitos reservados.</p>
     </footer>
 </body>
 </html>
