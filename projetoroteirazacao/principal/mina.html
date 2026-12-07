@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciamento de Pedidos</title>
+</head>
+<body>
+    <h1>Sistema de Roteirização</h1>
+    <h2>Cadastro de Registros</h2>
+
+    <form action="#" method="post">
+
+        <label for="codigo">Código do pedido:</label>
+        <input type="text" id="codigo" name="codigo" required>
+
+        <br><br>
+
+        <label for="destinario">Nome do destinatário:</label>
+        <input type="text" id="destinatario" name="destinario" required>
+
+        <br><br>
+
+        <label for="endereco">Endereço</label>
+        <input type="text" id="endereco" name="endereco" required>
+
+        <br><br>
+
+        <label for="status">Status:</label>
+
+        <select name="status" id="status">
+            <option value="pendente">Pendente</option>
+            <option value="andamento">Em andamento</option>
+            <option value="concluido">Concluído</option>
+        </select>
+
+        <br><br>
+
+        <label for="observacao">Observações:</label>
+        <textarea name="observacao" id="observacao"></textarea>
+
+        <br><br>
+
+        <button type="submit">Cadastrar pedido</button>
+
+    </form>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Código</th>
+                <th>Destinatário</th>
+                <th>Endereço</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>PED001</td>
+                <td>Dantas</td>
+                <td>Rua R. Dorneles Câmara, 30</td>
+                <td>Pendente</td>
+            </tr>
+
+            <tr>
+                <td>PED002</td>
+                <td>Guilherme</td>
+                <td>Rua Da Paz, 666</td>
+                <td>Em andamento</td>
+            </tr>
+
+            <tr>
+                <td>PED003</td>
+                <td>Michael Silva</td>
+                <td>4b Com GE</td>
+                <td>Concluído</td>
+            </tr>
+        </tbody>
+
+    </table>
+</body>
+</html>
