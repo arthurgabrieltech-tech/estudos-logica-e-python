@@ -1,143 +1,248 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro de Entregas</title>
+
+    <title>Entregas | Sistema de Roteirização</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <header>
-        <h1>Sistema de Roteirização</h1>
+
+<body class="pagina-entregas">
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho-entregas">
+
+        <div>
+            <h1>Sistema de Roteirização</h1>
+            <p>Gestão inteligente de entregas</p>
+        </div>
+
         <p>Usuário: Administrador</p>
+
     </header>
 
-   <nav>
-        <ul>
-            <li><a href="principal.html">Principal</a></li>
-            <li><a href="dashboard.html">Dashboard</a></li>
-            <li><a href="entregas.html">Cadastro de Entregas</a></li>
-        </ul>
+    <!-- Navegação -->
+    <nav class="navegacao-entregas">
+
+        <a href="principal.html">Principal</a>
+        <a href="entregas.html" class="link-ativo">Entregas</a>
+        <a href="dashboard.html">Dashboard</a>
+
     </nav>
 
-    <main>
-        <section>
+    <!-- Conteúdo principal -->
+    <main class="conteudo-entregas">
 
-            <h2 class="titulo-pagina">Cadastrar Entregas</h2>
+        <!-- Formulário -->
+        <section class="secao-cadastro">
+
+            <div class="titulo-secao">
+                <h2>Cadastrar nova entrega</h2>
+                <p>Preencha os dados abaixo para registrar um pedido.</p>
+            </div>
 
             <form action="#" method="post">
 
-                <label for="codigo">Código do pedido:</label>
-                <input type="text" id="codigo" name="codigo" required>
+                <div class="grupo-campos">
 
-                <br><br>
+                    <div class="campo">
+                        <label for="codigo">Código do pedido</label>
+                        <input
+                            type="text"
+                            id="codigo"
+                            name="codigo"
+                            placeholder="Ex.: PED001"
+                            required
+                        >
+                    </div>
 
-                <label for="destinatario">Nome do destinatário:</label>
-                <input type="text" name="destinatario" id="destinatario" required>
-                
-                <br><br>
+                    <div class="campo">
+                        <label for="destinatario">Nome do destinatário</label>
+                        <input
+                            type="text"
+                            id="destinatario"
+                            name="destinatario"
+                            placeholder="Nome completo"
+                            required
+                        >
+                    </div>
 
-                <label for="telefone">Telefone:</label>
-                <input type="tel" name="telefone" id="telefone" required>
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input
+                            type="tel"
+                            id="telefone"
+                            name="telefone"
+                            placeholder="(00) 00000-0000"
+                            required
+                        >
+                    </div>
 
-                <br><br>
+                    <div class="campo">
+                        <label for="cep">CEP</label>
+                        <input
+                            type="text"
+                            id="cep"
+                            name="cep"
+                            placeholder="00000-000"
+                            required
+                        >
+                    </div>
 
-                <label for="cep">CEP:</label>
-                <input type="text" name="cep" id="cep" required>
+                    <div class="campo campo-completo">
+                        <label for="endereco">Endereço de entrega</label>
+                        <input
+                            type="text"
+                            id="endereco"
+                            name="endereco"
+                            placeholder="Rua, número e complemento"
+                            required
+                        >
+                    </div>
 
-                <br><br> 
+                    <div class="campo">
+                        <label for="cidade">Cidade</label>
+                        <input
+                            type="text"
+                            id="cidade"
+                            name="cidade"
+                            placeholder="Ex.: Recife"
+                            required
+                        >
+                    </div>
 
-                <label for="endereco">Endereço de Entrega:</label>
-                <input type="text" name="endereco" id="endereco" required>
+                    <div class="campo">
+                        <label for="data-entrega">Data de entrega</label>
+                        <input
+                            type="date"
+                            id="data-entrega"
+                            name="data_entrega"
+                            required
+                        >
+                    </div>
 
-                <br><br>
+                    <div class="campo">
+                        <label for="status">Status do pedido</label>
+                        <select
+                            id="status"
+                            name="status"
+                            required
+                        >
+                            <option value="" selected disabled>
+                                Selecione o status
+                            </option>
 
-                <label for="cidade">Cidade:</label>
-                <input type="text" name="cidade" id="cidade" required>
+                            <option value="pendente">Pendente</option>
+                            <option value="andamento">Em andamento</option>
+                            <option value="concluido">Concluído</option>
+                        </select>
+                    </div>
 
-                <br><br>
+                    <div class="campo campo-completo">
+                        <label for="observacoes">Observações</label>
+                        <textarea
+                            id="observacoes"
+                            name="observacoes"
+                            rows="4"
+                            placeholder="Informações adicionais sobre a entrega..."
+                        ></textarea>
+                    </div>
 
-                <label for="entrega">Data de entrega:</label>
-                <input type="date" name="entrega" id="entrega" required>
+                </div>
 
-                <br><br>
+                <div class="acoes-formulario">
+                    <button type="reset" class="botao-limpar">
+                        Limpar campos
+                    </button>
 
-                <label for="status">Status:</label>
-                <select name="status" id="status" required>
-                    <option value="" selected disabled>Selecione o status</option>
-                    <option value="pendente">Pendente</option>
-                    <option value="andamento">Em andamento</option>
-                    <option value="concluido">Concluído</option>
-                </select>
-
-                <br><br>
-
-                <label for="observacao">Observações:</label>
-                <textarea name="observacao" id="observacao"></textarea>
-
-                <br><br>
-
-                <button type="submit">Cadastrar pedido</button>
+                    <button type="submit" class="botao-cadastrar">
+                        Cadastrar pedido
+                    </button>
+                </div>
 
             </form>
 
         </section>
 
-        <section>
-            <h2>Pedidos Cadastrados</h2>
-             <table>
+        <!-- Tabela de pedidos -->
+        <section class="secao-pedidos">
 
-                <thead>
-                    <tr>
-                        <th>Código</th>
-                        <th>Destinatário</th>
-                        <th>Telefone</th>
-                        <th>Endereço</th>
-                        <th>Cidade</th>
-                        <th>Data</th>
-                        <th>Status</th>
-                    </tr>
-                </thead>
+            <div class="titulo-secao">
+                <h2>Pedidos cadastrados</h2>
+                <p>Consulte os pedidos registrados no sistema.</p>
+            </div>
 
-                <tbody>
-                    <tr>
-                        <td>PED001</td>
-                        <td>Arthur</td>
-                        <td>81986221699</td>
-                        <td>Rua R. Dorneles Câmara, 30</td>
-                        <td>Recife</td>
-                        <td>11/12/2026</td>
-                        <td>Em andamento</td>
-                    </tr>
+            <div class="tabela-responsiva">
 
-                    <tr>
-                        <td>PED002</td>
-                        <td>Guilherme</td>
-                        <td>81984970564</td>
-                        <td>Rua da Paz, 23</td>
-                        <td>Recife</td>
-                        <td>02/02/2027</td>
-                        <td>Pendente</td>
-                    </tr>
+                <table>
 
-                    <tr>
-                        <td>PED003</td>
-                        <td>Matthews</td>
-                        <td>81995667030</td>
-                        <td>Av. Embaixo da Ponte, 000</td>
-                        <td>Olinda</td>
-                        <td>06/12/2026</td>
-                        <td>Concluído</td>
-                    </tr>
-                </tbody>
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Destinatário</th>
+                            <th>Telefone</th>
+                            <th>Cidade</th>
+                            <th>Data</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
 
-            </table>
+                    <tbody>
+
+                        <tr>
+                            <td>PED001</td>
+                            <td>João Silva</td>
+                            <td>(81) 99999-1111</td>
+                            <td>Recife</td>
+                            <td>10/12/2026</td>
+                            <td>
+                                <span class="status pendente">Pendente</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>PED002</td>
+                            <td>Maria Santos</td>
+                            <td>(81) 99999-2222</td>
+                            <td>Olinda</td>
+                            <td>11/12/2026</td>
+                            <td>
+                                <span class="status andamento">Em andamento</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>PED003</td>
+                            <td>Pedro Oliveira</td>
+                            <td>(81) 99999-3333</td>
+                            <td>Jaboatão</td>
+                            <td>12/12/2026</td>
+                            <td>
+                                <span class="status concluido">Concluído</span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
         </section>
 
     </main>
-    
-    <footer>
-        <p>&copy; 2026 Sistema de Roteirização. Todos os direitos reservados.</p>
+
+    <!-- Rodapé -->
+    <footer class="rodape-entregas">
+
+        <p>
+            &copy; 2026 Sistema de Roteirização.
+            Todos os direitos reservados.
+        </p>
+
     </footer>
 
 </body>
