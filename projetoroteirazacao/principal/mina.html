@@ -1,85 +1,130 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerenciamento de Pedidos</title>
+
+    <title>Principal | Sistema de Roteirização</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <h1>Sistema de Roteirização</h1>
-    <h2>Cadastro de Registros</h2>
 
-    <form action="#" method="post">
+<body class="pagina-principal">
 
-        <label for="codigo">Código do pedido:</label>
-        <input type="text" id="codigo" name="codigo" required>
+    <!-- Cabeçalho -->
+    <header class="cabecalho-principal">
 
-        <br><br>
+        <div class="identidade-sistema">
+            <h1>Sistema de Roteirização</h1>
+            <p>Gestão inteligente de entregas</p>
+        </div>
 
-        <label for="destinario">Nome do destinatário:</label>
-        <input type="text" id="destinatario" name="destinario" required>
+        <div class="usuario">
+            <p>Usuário: Administrador</p>
+        </div>
 
-        <br><br>
+    </header>
 
-        <label for="endereco">Endereço</label>
-        <input type="text" id="endereco" name="endereco" required>
+    <!-- Navegação -->
+    <nav class="navegacao-principal">
 
-        <br><br>
+        <a href="principal.html" class="link-ativo">Principal</a>
+        <a href="entregas.html">Entregas</a>
+        <a href="dashboard.html">Dashboard</a>
 
-        <label for="status">Status:</label>
+    </nav>
 
-        <select name="status" id="status">
-            <option value="pendente">Pendente</option>
-            <option value="andamento">Em andamento</option>
-            <option value="concluido">Concluído</option>
-        </select>
+    <!-- Conteúdo principal -->
+    <main class="conteudo-principal">
 
-        <br><br>
+        <!-- Apresentação -->
+        <section class="boas-vindas">
 
-        <label for="observacao">Observações:</label>
-        <textarea name="observacao" id="observacao"></textarea>
+            <h2>Bem-vindo ao Sistema de Roteirização</h2>
 
-        <br><br>
+            <p>
+                Gerencie suas entregas, organize seus pedidos
+                e acompanhe as operações logísticas de maneira
+                simples e eficiente.
+            </p>
 
-        <button type="submit">Cadastrar pedido</button>
+            <a href="entregas.html" class="botao-principal">
+                Cadastrar nova entrega
+            </a>
 
-    </form>
+        </section>
 
-    <table>
+        <!-- Funcionalidades -->
+        <section class="funcionalidades">
 
-        <thead>
-            <tr>
-                <th>Código</th>
-                <th>Destinatário</th>
-                <th>Endereço</th>
-                <th>Status</th>
-            </tr>
-        </thead>
+            <h2>Funcionalidades do sistema</h2>
 
-        <tbody>
-            <tr>
-                <td>PED001</td>
-                <td>Dantas</td>
-                <td>Rua R. Dorneles Câmara, 30</td>
-                <td>Pendente</td>
-            </tr>
+            <div class="grade-funcionalidades">
 
-            <tr>
-                <td>PED002</td>
-                <td>Guilherme</td>
-                <td>Rua Da Paz, 666</td>
-                <td>Em andamento</td>
-            </tr>
+                <article class="card-funcionalidade">
 
-            <tr>
-                <td>PED003</td>
-                <td>Michael Silva</td>
-                <td>4b Com GE</td>
-                <td>Concluído</td>
-            </tr>
-        </tbody>
+                    <h3>Cadastro de Entregas</h3>
 
-    </table>
+                    <p>
+                        Registre novos pedidos, informe os dados
+                        dos destinatários e acompanhe o status
+                        das entregas.
+                    </p>
+
+                    <a href="entregas.html">
+                        Acessar entregas
+                    </a>
+
+                </article>
+
+                <article class="card-funcionalidade">
+
+                    <h3>Dashboard</h3>
+
+                    <p>
+                        Consulte indicadores operacionais e
+                        acompanhe a quantidade de pedidos
+                        pendentes, em andamento e concluídos.
+                    </p>
+
+                    <a href="dashboard.html">
+                        Acessar dashboard
+                    </a>
+
+                </article>
+
+                <article class="card-funcionalidade">
+
+                    <h3>Gestão Logística</h3>
+
+                    <p>
+                        Centralize as informações dos pedidos
+                        e facilite o acompanhamento das
+                        operações de entrega.
+                    </p>
+
+                    <a href="entregas.html">
+                        Gerenciar pedidos
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape-principal">
+
+        <p>
+            &copy; 2026 Sistema de Roteirização.
+            Todos os direitos reservados.
+        </p>
+
+    </footer>
+
 </body>
 </html>
