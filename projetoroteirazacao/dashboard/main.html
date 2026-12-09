@@ -1,90 +1,209 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Painel de Controle</title>
+
+    <title>Dashboard | Sistema de Roteirização</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
 
-    <header>
-        <h1>Sistema de Roteirização</h1>
+<body class="pagina-dashboard">
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho-dashboard">
+
+        <div>
+            <h1>Sistema de Roteirização</h1>
+            <p>Gestão inteligente de entregas</p>
+        </div>
+
         <p>Usuário: Administrador</p>
+
     </header>
 
-    <nav>
-        <ul>
-            <li><a href="principal.html">Dashboard</a></li>
-            <li><a href="entregas.html">Cadastro de Entregas</a></li>
-            <li><a href="dashboard.html">Gerenciamento de Pedidos</a></li>
-        </ul>
+    <!-- Navegação -->
+    <nav class="navegacao-dashboard">
+
+        <a href="principal.html">Principal</a>
+        <a href="entregas.html">Entregas</a>
+        <a href="dashboard.html" class="link-ativo">Dashboard</a>
+
     </nav>
 
-    <main>
+    <!-- Conteúdo principal -->
+    <main class="conteudo-dashboard">
 
-        <section>
-            <h2>Indicadores</h2>
+        <!-- Título -->
+        <section class="titulo-dashboard">
 
-            <article>
-                <h3>Total de Pedidos</h3>
-                <p>150</p>
+            <div>
+                <h2>Visão geral da operação</h2>
+                <p>Acompanhe os indicadores e o andamento das entregas.</p>
+            </div>
+
+            <a href="entregas.html" class="botao-dashboard">
+                Cadastrar entrega
+            </a>
+
+        </section>
+
+        <!-- Indicadores -->
+        <section class="indicadores">
+
+            <article class="card-indicador total">
+
+                <h3>Total de pedidos</h3>
+                <p class="numero-indicador">150</p>
+                <span>Pedidos registrados</span>
+
             </article>
 
-            <article>
-                <h3>Pedidos Pendentes</h3>
-                <p>52</p>
+            <article class="card-indicador pendente">
+
+                <h3>Pendentes</h3>
+                <p class="numero-indicador">35</p>
+                <span>Aguardando processamento</span>
+
             </article>
 
-            <article>
-                <h3>Pedidos em Andamento</h3>
-                <p>60</p>
+            <article class="card-indicador andamento">
+
+                <h3>Em andamento</h3>
+                <p class="numero-indicador">45</p>
+                <span>Em processo de entrega</span>
+
             </article>
 
-            <article>
-                <h3>Pedidos Concluídos</h3>
-                <p>38</p>
+            <article class="card-indicador concluido">
+
+                <h3>Concluídos</h3>
+                <p class="numero-indicador">70</p>
+                <span>Entregas finalizadas</span>
+
             </article>
 
         </section>
 
-        <section>
-            <h2>Pedidos Recentes</h2>
-            <table>
-        
-                <thead>
-                    <tr>
-                        <th>Código</th>
-                        <th>Destinatário</th>
-                        <th>Status</th>
-                    </tr>
-                </thead>
+        <!-- Pedidos recentes -->
+        <section class="secao-dashboard">
 
-                <tbody>
-                    <tr>
-                        <td>001</td>
-                        <td>João da Silva</td>
-                        <td>Pendente</td>
-                    </tr>
-                    <tr>
-                        <td>002</td>
-                        <td>Maria Oliveira</td>
-                        <td>Em Andamento</td>
-                    </tr>
-                    <tr>
-                        <td>003</td>
-                        <td>Carlos Santos</td>
-                        <td>Concluído</td>
-                    </tr>
-                </tbody>
+            <div class="titulo-secao-dashboard">
+                <h2>Pedidos recentes</h2>
+                <a href="entregas.html">Ver todos os pedidos</a>
+            </div>
 
-            </table>
+            <div class="tabela-dashboard">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Destinatário</th>
+                            <th>Cidade</th>
+                            <th>Data</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>PED001</td>
+                            <td>João Silva</td>
+                            <td>Recife</td>
+                            <td>10/12/2026</td>
+                            <td>
+                                <span class="status-dashboard concluido">
+                                    Concluído
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>PED002</td>
+                            <td>Maria Santos</td>
+                            <td>Olinda</td>
+                            <td>11/12/2026</td>
+                            <td>
+                                <span class="status-dashboard andamento">
+                                    Em andamento
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>PED003</td>
+                            <td>Pedro Oliveira</td>
+                            <td>Jaboatão</td>
+                            <td>12/12/2026</td>
+                            <td>
+                                <span class="status-dashboard pendente">
+                                    Pendente
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>PED004</td>
+                            <td>Ana Costa</td>
+                            <td>Paulista</td>
+                            <td>13/12/2026</td>
+                            <td>
+                                <span class="status-dashboard andamento">
+                                    Em andamento
+                                </span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Desempenho operacional -->
+        <section class="secao-dashboard">
+
+            <h2>Desempenho operacional</h2>
+
+            <div class="resumo-operacional">
+
+                <article class="item-resumo">
+                    <h3>46,7%</h3>
+                    <p>Pedidos concluídos</p>
+                </article>
+
+                <article class="item-resumo">
+                    <h3>23,3%</h3>
+                    <p>Pedidos pendentes</p>
+                </article>
+
+                <article class="item-resumo">
+                    <h3>30%</h3>
+                    <p>Pedidos em andamento</p>
+                </article>
+
+            </div>
+
         </section>
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 Sistema de Roteirização. Todos os direitos reservados.</p>
+    <!-- Rodapé -->
+    <footer class="rodape-dashboard">
+
+        <p>
+            &copy; 2026 Sistema de Roteirização.
+            Todos os direitos reservados.
+        </p>
+
     </footer>
+
 </body>
 </html>
